@@ -1,0 +1,33 @@
+{
+  "settings": {
+    "title": "Settings",
+    "general": {
+      "title": "General Settings",
+      "theme": "Dark/Light Mode (Theme)",
+      "language": "Language",
+      "notifications": "Notifications"
+    },
+    "account": {
+      "title": "Account Settings",
+      "edit_profile": "Edit Profile",
+      "change_password": "Change Password",
+      "logout": "Logout"
+    },
+    "privacy": {
+      "title": "Privacy",
+      "share_data": "Share Usage Data",
+      "policy": "Privacy Policy"
+    },
+    "about": {
+      "title": "About",
+      "version": "Application Version",
+      "app_info": "Application Info"
+    },
+    "save_button": "Save Settings",
+    "save_success": "Settings saved!"
+  },
+  "languages": {
+    "thai": "Thai",
+    "english": "English"
+  }
+}

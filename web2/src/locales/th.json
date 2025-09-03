@@ -1,0 +1,33 @@
+{
+  "settings": {
+    "title": "การตั้งค่า",
+    "general": {
+      "title": "ตั้งค่าทั่วไป",
+      "theme": "โหมดกลางวัน/กลางคืน",
+      "language": "ภาษา",
+      "notifications": "การแจ้งเตือน"
+    },
+    "account": {
+      "title": "ตั้งค่าบัญชี",
+      "edit_profile": "แก้ไขโปรไฟล์",
+      "change_password": "เปลี่ยนรหัสผ่าน",
+      "logout": "ออกจากระบบ"
+    },
+    "privacy": {
+      "title": "ความเป็นส่วนตัว",
+      "share_data": "แชร์ข้อมูลการใช้งาน",
+      "policy": "นโยบายความเป็นส่วนตัว"
+    },
+    "about": {
+      "title": "เกี่ยวกับ",
+      "version": "เวอร์ชันแอปพลิเคชัน",
+      "app_info": "ข้อมูลแอปพลิเคชัน"
+    },
+    "save_button": "บันทึกการตั้งค่า",
+    "save_success": "การตั้งค่าถูกบันทึกแล้ว!"
+  },
+  "languages": {
+    "thai": "ไทย",
+    "english": "English"
+  }
+}
